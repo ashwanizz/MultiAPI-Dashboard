@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Application data (generated at runtime)
+logs/*.log
+exports/*.csv
+exports/*.json
+data/history.json
+
+# Keep the directory structure
+!logs/.gitkeep
+!exports/.gitkeep
+!data/.gitkeep
+!screenshots/.gitkeep
+
+# Environment variables
+.env
+.env.local
