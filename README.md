@@ -113,7 +113,6 @@ MultiAPI-Dashboard/
 ├── data/                # Persistent data (search history)
 │   └── history.json
 └── screenshots/         # Application screenshots
-    └── README.md
 ```
 
 ---
