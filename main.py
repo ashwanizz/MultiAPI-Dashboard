@@ -12,7 +12,7 @@ Features:
     ✓ CSV & JSON export
     ✓ Beautiful ANSI-colored CLI
 
-Author: Ashwa
+Author: Ashwani
 Version: 1.0.0
 License: MIT
 """

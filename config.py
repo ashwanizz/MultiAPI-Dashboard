@@ -12,7 +12,7 @@ import os
 # ============================================================
 APP_NAME = "MultiAPI Dashboard"
 APP_VERSION = "1.0.0"
-APP_AUTHOR = "Ashwa"
+APP_AUTHOR = "Ashwani"
 
 # ============================================================
 # Directory Paths
@@ -41,7 +41,7 @@ CRYPTO_COIN_URL = f"{CRYPTO_API_BASE}/coins/{{coin_id}}"
 
 # News API (NewsData.io — free key, no credit card)
 # Register at https://newsdata.io to get your free API key
-NEWS_API_KEY = ""  # <-- Paste your free NewsData.io API key here
+NEWS_API_KEY = "pub_f0c6185817d5456e93e74be3ea5a3a9b"
 NEWS_API_URL = "https://newsdata.io/api/1/latest"
 
 # News Fallback (Google News RSS — no key required)

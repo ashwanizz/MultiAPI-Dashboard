@@ -185,6 +185,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 **Built with ❤️ using Python**
 
-*A project by Ashwa*
+*A project by Ashwani*
 
 </div>
